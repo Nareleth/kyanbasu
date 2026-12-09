@@ -81,5 +81,6 @@ const (
     Key_9 Key = '9'
 
     // Special Characters
-    Key_Tilde Key = '~'
+    Key_Ctrl_C  Key = 0x03
+    Key_Tilde   Key = '~'
 )

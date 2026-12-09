@@ -101,7 +101,14 @@ func (t *Term) ReadKey() Key {
         panic(err)
     }    
 
-    return Key(b[0])
+    key := Key(b[0])
+
+    if key == Key_Ctrl_C {
+        t.CloseTerm()
+        os.Exit(130)
+    }
+
+    return key
 }
 
 
